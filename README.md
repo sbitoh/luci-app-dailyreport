@@ -72,8 +72,9 @@
 根据你固件所使用的包管理器选择对应格式：
 
 #### 传统 `opkg` 环境 (OpenWrt 24.10, 23.05 及历史固件)
-- 📦 **最新版 v1.6.1**: [点击下载 luci-app-dailyreport_1.6.1-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.6.1-1_all.ipk)
-- 📦 **上一版 v1.6.0**: [点击下载 luci-app-dailyreport_1.6.0-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.6.0-1_all.ipk)
+- 📦 **最新版 v1.6.2**: [点击下载 luci-app-dailyreport_1.6.2-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.6.2-1_all.ipk)
+- 📦 **上一版 v1.6.1**: [点击下载 luci-app-dailyreport_1.6.1-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.6.1-1_all.ipk)
+- 📦 **历史版本 v1.6.0**: [点击下载 luci-app-dailyreport_1.6.0-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.6.0-1_all.ipk)
 - 📦 **历史版本 v1.5.0**: [点击下载 luci-app-dailyreport_1.5.0-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.5.0-1_all.ipk)
 - 📦 **历史版 v1.4.0**: [点击下载 luci-app-dailyreport_1.4.0-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.4.0-1_all.ipk)
 - 📦 **历史版 v1.3.2**: [点击下载 luci-app-dailyreport_1.3.2-1_all.ipk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.3.2-1_all.ipk)
@@ -85,14 +86,15 @@
 
 OpenWrt 终端一键安装：
 ```bash
-wget -O /tmp/luci-app-dailyreport.ipk https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.6.1-1_all.ipk
+wget -O /tmp/luci-app-dailyreport.ipk https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport_1.6.2-1_all.ipk
 opkg install /tmp/luci-app-dailyreport.ipk
 /etc/init.d/rpcd reload
 ```
 
 #### 新版 `apk` (APK v3) 环境 (OpenWrt SNAPSHOT / 主线开发版)
-- 🚀 **最新版 v1.6.1 APK**: [点击下载 luci-app-dailyreport-1.6.1-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.6.1-r1.apk)
-- 🚀 **上一版 v1.6.0 APK**: [点击下载 luci-app-dailyreport-1.6.0-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.6.0-r1.apk)
+- 🚀 **最新版 v1.6.2 APK**: [点击下载 luci-app-dailyreport-1.6.2-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.6.2-r1.apk)
+- 🚀 **上一版 v1.6.1 APK**: [点击下载 luci-app-dailyreport-1.6.1-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.6.1-r1.apk)
+- 🚀 **历史版本 v1.6.0 APK**: [点击下载 luci-app-dailyreport-1.6.0-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.6.0-r1.apk)
 - 🚀 **历史版本 v1.5.0 APK**: [点击下载 luci-app-dailyreport-1.5.0-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.5.0-r1.apk)
 - 🚀 **历史版 v1.4.0 APK**: [点击下载 luci-app-dailyreport-1.4.0-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.4.0-r1.apk)
 - 🚀 **历史版 v1.3.2 APK**: [点击下载 luci-app-dailyreport-1.3.2-r1.apk](https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.3.2-r1.apk)
@@ -102,7 +104,7 @@ opkg install /tmp/luci-app-dailyreport.ipk
 
 OpenWrt 终端一键安装：
 ```bash
-wget -O /tmp/luci-app-dailyreport.apk https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.6.1-r1.apk
+wget -O /tmp/luci-app-dailyreport.apk https://raw.githubusercontent.com/sbitoh/luci-app-dailyreport/main/bin/packages/luci-app-dailyreport-1.6.2-r1.apk
 apk add --allow-untrusted /tmp/luci-app-dailyreport.apk
 /etc/init.d/rpcd reload
 ```
@@ -121,6 +123,11 @@ apk add --allow-untrusted /tmp/luci-app-dailyreport.apk
 ---
 
 ## 📝 更新日志 (Release Notes)
+
+### v1.6.2 (2026-11-30)
+- 🐛 **修复整点定时日报与快照任务争锁导致的静默丢件**：
+  - 修复在 `08:00` 整点触发时，日报主任务（`auto`）与整点快照任务（`save_snapshot`）同时竞争 `/tmp/dailyreport.lock` 导致日报静默退出的问题。
+  - 针对 OpenWrt 底层 BusyBox `flock` 不支持 `-w`（等待超时）参数的特性，将 `auto` 模式的抢锁逻辑重构为兼容 BusyBox 的 `flock -n` 轮询等待（最多排队等待 60 秒），彻底解决因 `flock -w` 报错而静默退出的问题。
 
 ### v1.6.1 (2026-11-19)
 - 🔒 **代理控制台对接方式规范化**：端口与凭据一律从 `/etc/openclash/config.yaml` 动态读取，不再依赖内置默认值，运行时零配置即可对接 OpenClash / Mihomo。

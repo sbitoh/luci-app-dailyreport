@@ -21,7 +21,19 @@ REPORT_LANG=$(get_cfg "lang")
 # （test 模式由网页点击触发，不参与抢占，避免用户点击被无声丢弃）
 if [ "$1" != "test" ] && command -v flock >/dev/null 2>&1; then
     exec 9>"/tmp/dailyreport.lock"
-    flock -n 9 || exit 0
+    if [ "$1" = "auto" ]; then
+        # 核心发信任务：排队等待锁释放（最多轮询 60 秒），兼容 BusyBox flock (不支持 -w)
+        WAIT_SEC=0
+        while ! flock -n 9 2>/dev/null; do
+            sleep 1
+            WAIT_SEC=$((WAIT_SEC + 1))
+            if [ "$WAIT_SEC" -ge 60 ]; then
+                exit 0
+            fi
+        done
+    else
+        flock -n 9 || exit 0
+    fi
 fi
 
 # 0. 检查是否跨天并重置每日流量统计
